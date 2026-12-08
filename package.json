@@ -1,0 +1,37 @@
+{
+  "name": "hemmingway-ai-sdk",
+  "version": "1.0.0",
+  "description": "Zero-dependency ESM & TypeScript client and starter examples for Hemmingway Cloud (OpenAI-compatible API).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "hemmingway",
+    "ai",
+    "sdk",
+    "openai-compatible",
+    "llm",
+    "streaming",
+    "tool-calling",
+    "structured-outputs",
+    "typescript"
+  ],
+  "homepage": "https://cloud.hemmingway.io/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukeckprobierts/hemmingway-ai-sdk.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
